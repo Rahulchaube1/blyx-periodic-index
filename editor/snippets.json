@@ -1,0 +1,12 @@
+{
+  "periodic_index": {
+    "prefix": "periodic_index",
+    "body": "periodic_index(${1:position}, ${2:width})",
+    "description": "Periodic Index \u00b7 Wrap a signed pixel or lattice coordinate into a repeating axis of positive integer width."
+  },
+  "Import periodic_index": {
+    "prefix": "use_periodic_index",
+    "body": "use vendor::periodic_index::periodic_index;",
+    "description": "Import the installed Periodic Index module"
+  }
+}
