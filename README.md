@@ -6,6 +6,9 @@ Wrap a signed pixel or lattice coordinate into a repeating axis of positive inte
 
 Geometry, maps and layout · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-periodic-index](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-periodic-index.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-periodic-index)
+
 ## Function
 
 ```blyx
